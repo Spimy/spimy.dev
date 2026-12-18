@@ -320,7 +320,7 @@ export const gear: Gear[] = [
   },
   {
     id: 'aspnet',
-    name: 'ASP.NET Core',
+    name: 'ASP.NET',
     abbr: '.N',
     group: 'artifact',
     kind: 'Framework',
@@ -328,6 +328,7 @@ export const gear: Gear[] = [
     status: 'locked',
     unlock:
       'Currently in training. Unlocks once something built with it is ready to show.',
+    tags: ['ASP.NET'],
   },
   {
     id: 'astro',
@@ -509,6 +510,17 @@ export const gear: Gear[] = [
     note: 'Used for small projects or when a lightweight database is needed. Also used when I first started learning Django, because it is the default database for new Django projects.',
     status: 'active',
     tags: ['SQLite'],
+  },
+  {
+    id: 'mssql',
+    name: 'Microsoft SQL Server',
+    abbr: 'MS',
+    group: 'relic',
+    kind: 'Database',
+    blurb: 'Microsoft’s relational database, usually paired with .NET.',
+    note: 'Part of the stack at my current internship, alongside ASP.NET. New to me, but the relational ideas carry over from PostgreSQL and MySQL.',
+    status: 'active',
+    tags: ['MSSQL'],
   },
   {
     id: 'supabase',
