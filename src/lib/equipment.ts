@@ -162,9 +162,9 @@ export const gear: Gear[] = [
     group: 'weapon',
     kind: 'Language',
     blurb: 'Statically typed language behind the .NET ecosystem.',
-    status: 'locked',
-    unlock:
-      'Being trained for my next phase. Unlocks once I have built something real with it.',
+    note: 'Picked up at my internship for backend changes on .NET Framework.',
+    status: 'active',
+    tags: ['C#'],
   },
   {
     id: 'python',
@@ -325,9 +325,8 @@ export const gear: Gear[] = [
     group: 'artifact',
     kind: 'Framework',
     blurb: 'Microsoft’s framework for web apps and APIs on .NET.',
-    status: 'locked',
-    unlock:
-      'Currently in training. Unlocks once something built with it is ready to show.',
+    note: 'Used at my internship for backend changes on .NET Framework, when a front-end feature needs them.',
+    status: 'active',
     tags: ['ASP.NET'],
   },
   {
@@ -400,9 +399,9 @@ export const gear: Gear[] = [
     group: 'artifact',
     kind: 'Library',
     blurb: 'Library for building user interfaces from components.',
-    status: 'locked',
-    unlock:
-      'This will be unlocked automatically upon publishing a Next.js project.',
+    note: 'I chose Vue over it in 2020, then picked it up at my internship, where I am migrating a legacy front end to React.',
+    status: 'active',
+    tags: ['React'],
   },
   {
     id: 'next',
