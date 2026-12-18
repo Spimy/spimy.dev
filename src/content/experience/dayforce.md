@@ -11,7 +11,7 @@ url: 'https://www.dayforce.com'
 bonuses:
   - { label: 'Frontend', before: 'Vue + Svelte', after: 'Vue + Svelte + React' }
   - { label: 'Team', before: 'Single team', after: 'Cross-team' }
-tags: ['React', 'ASP.NET', 'MSSQL']
+tags: ['React', 'ASP.NET', 'C#', 'MSSQL']
 ---
 
 - Checked feature parity between legacy Dojo Toolkit screens and their React versions, closing gaps in missing behaviour and fixing UI and UX bugs along the way.
