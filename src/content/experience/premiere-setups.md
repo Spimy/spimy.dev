@@ -2,7 +2,7 @@
 company: 'Premiere Setups'
 logo: 'premiere-setups'
 role: 'Discord Bot Developer'
-type: 'Contract'
+type: 'Freelance'
 location: 'Remote'
 start: '2022-03'
 end: '2022-08'
