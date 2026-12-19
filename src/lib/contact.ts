@@ -81,10 +81,9 @@ export async function sendContactEmail(
     throw new Error('SMTP_HOST is not set');
   }
 
-  const to = CONTACT_TO ?? SMTP_USER;
-  const from = CONTACT_FROM ?? SMTP_USER;
-  if (!to || !from)
-    throw new Error('Set CONTACT_TO and CONTACT_FROM (or SMTP_USER)');
+  const to = CONTACT_TO;
+  const from = CONTACT_FROM;
+  if (!to || !from) throw new Error('Set CONTACT_TO and CONTACT_FROM');
 
   const transport = nodemailer.createTransport({
     host: SMTP_HOST,
