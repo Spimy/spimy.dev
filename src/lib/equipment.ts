@@ -399,7 +399,7 @@ export const gear: Gear[] = [
     group: 'artifact',
     kind: 'Library',
     blurb: 'Library for building user interfaces from components.',
-    note: 'I chose Vue over it in 2020, then picked it up at my internship, where I am migrating a legacy front end to React.',
+    note: 'Chose Vue over it in 2020. First used it professionally at Dayforce, building custom components to a shared design system to migrate a Dojo Toolkit section, and checking feature parity on others.',
     status: 'active',
     tags: ['React'],
   },

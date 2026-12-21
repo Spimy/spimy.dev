@@ -14,5 +14,6 @@ bonuses:
 tags: ['React', 'ASP.NET', 'C#', 'MSSQL']
 ---
 
-- Checked feature parity between legacy Dojo Toolkit screens and their React versions, closing gaps in missing behaviour and fixing UI and UX bugs along the way.
+- Migrated a remaining Dojo Toolkit section to React, building custom components to match the shared design system and recreating its original behaviour.
+- Checked feature parity between legacy screens and their React versions, closing gaps in missing behaviour and fixing UI and UX bugs along the way.
 - Owned quality assurance for completed work, using SQL Server to verify behaviour and to change site settings not available through the UI.
